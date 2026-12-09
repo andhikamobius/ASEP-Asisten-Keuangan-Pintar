@@ -249,3 +249,4 @@ A: TailwindCSS digunakan agar penulisan arsitektur komponen sangat cepat dengan 
 *   **Recharts:** Diagram visual grafik bundar keuangan.
 *   **Vite & React Community.** 
 *   Inspirasi Persona dari Gintama (Hideaki Sorachi) — semua hak karakter / sifat berada di properti milik pemilik resminya.
+
